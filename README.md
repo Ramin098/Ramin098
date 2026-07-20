@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=24&duration=3000&pause=1200&color=9d4edd&center=true&vCenter=true&width=600&lines=Computer+Engineering+%E2%80%94+AI%2FML+Engineer;Building+practical+Machine+Learning+solutions;Currently+exploring+Deep+Learning+%26+MLOps" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=24&duration=3000&pause=1200&color=9d4edd&center=true&vCenter=true&width=600&lines=Computer+Engineering+%E2%80%94+AI%2FML+Engineer;Building+Machine+Learning+solutions;Currently+exploring+Deep+Learning+%26+MLOps" alt="Typing SVG" />
 
 <br/>
 
